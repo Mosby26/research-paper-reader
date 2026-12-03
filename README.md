@@ -56,7 +56,7 @@ requirements.txt         固定依赖
 scripts/extract_pdf.py   全文解析（页码、章节、元数据、警告）
 scripts/extract_metadata.py  仅题录
 references/              阅读规范与分析方法
-assets/note-template.md  十一节笔记模板
+assets/note-template.md  笔记模板
 tests/                   解析样例
 ```
 
