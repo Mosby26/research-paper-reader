@@ -57,3 +57,7 @@ references/              阅读规范与分析方法
 assets/note-template.md  十一节笔记模板
 tests/                   解析样例
 ```
+
+## 许可证
+
+MIT，见 [LICENSE](LICENSE)。
