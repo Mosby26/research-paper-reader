@@ -1,8 +1,10 @@
 # Research Paper Reader
 
-一个 OpenAI Codex Skill：将普通可检索的科研论文 PDF 整理为带原文页码定位的中文 Markdown 精读笔记。完整笔记沿用十一节模板，也可以只解读某个实验或公式。
+一个用于科研论文精读的 Agent Skill：读取可检索的论文 PDF，生成中文 Markdown 精读笔记，涵盖论文信息、研究问题、方法与公式、实验结果、创新与局限，关键结论标注原文页码。也可以只解读某个实验或公式。
 
-需要：可运行的 Codex、Python 3.10+、PyMuPDF 1.26.7（见 requirements.txt）。不含 OCR，扫描版 PDF 需先转为可检索版本。
+本 Skill 采用通用的 SKILL.md 格式，已在 OpenAI Codex 中测试通过。其他支持同一格式的 Agent（如 Claude Code）理论上也能加载，但未经测试。
+
+需要：Python 3.10+、PyMuPDF 1.26.7（见 requirements.txt）。不含 OCR，扫描版 PDF 需先转为可检索版本。
 
 ## 安装到一个项目
 
