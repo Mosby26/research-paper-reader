@@ -9,7 +9,7 @@
 在你的项目根目录执行（Windows PowerShell）：
 
 ```powershell
-git clone https://github.com/<用户名>/research-paper-reader.git .agents/skills/research-paper-reader
+git clone https://github.com/Mosby26/research-paper-reader.git .agents/skills/research-paper-reader
 python -m venv .venv
 .\.venv\Scripts\python.exe -m pip install -r .agents/skills/research-paper-reader/requirements.txt
 ```
@@ -17,7 +17,7 @@ python -m venv .venv
 macOS / Linux：
 
 ```bash
-git clone https://github.com/<用户名>/research-paper-reader.git .agents/skills/research-paper-reader
+git clone https://github.com/Mosby26/research-paper-reader.git .agents/skills/research-paper-reader
 python3 -m venv .venv
 .venv/bin/python -m pip install -r .agents/skills/research-paper-reader/requirements.txt
 ```
